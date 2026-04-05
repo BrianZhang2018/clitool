@@ -5,6 +5,7 @@ dist/
 .opencli/
 .mcp.json
 *.log
+!*.tgz
 .DS_Store
 
 # VitePress
